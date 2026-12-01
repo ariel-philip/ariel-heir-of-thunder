@@ -1,7 +1,7 @@
 # ARIEL — HEIR OF THUNDER
 ### Chapter I: The Spark of War
 
-**[▶ Play it in your browser](https://arielphilip.github.io/ariel-heir-of-thunder/)** (desktop Chrome, Edge or Firefox; mouse and keyboard; the first load is about 200 MB)
+**[▶ Play it in your browser](https://ariel-philip.github.io/ariel-heir-of-thunder/)** (desktop Chrome, Edge or Firefox; mouse and keyboard; the first load is about 200 MB)
 
 A third-person action RPG about Greek gods, in the style of Elden Ring, built with three.js.
 You play **Ariel Stormborn**: a high-school junior at Westbrook High who learns he is the son of **Zeus**.
